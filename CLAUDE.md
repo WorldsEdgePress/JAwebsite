@@ -117,9 +117,10 @@ fantasy-regency, sci-fi-fantasy, jessealexanderbooks/ (old QR codes — keep).
 - Never list giveaways that are toggled OFF in StoryOrigin. (The old "Bite Me, It's
   Halloween" GIVEAWAY stays off — it grew into a full paid release, standalone, no
   series, coming September 2026. Don't confuse the two.)
-- Accidentally's freebies: "A Little Christmas Mischief" (opening scene + coloring page) is
-  PUBLIC and on the site (Dec 2026). "A Christmas Coloring Collection" is book-buyers-only
-  (back matter) — NOT on the site until she says so (planned: early 2027).
+- Accidentally's freebies (both on the site since Dec 2026, Collection listed first):
+  "A Christmas Coloring Collection" (the full coloring gift — she opened it to everyone in
+  Dec 2026, a Christmas gift is worth most in December) and "A Little Christmas Mischief"
+  (opening-scene excerpt + one coloring page; also the Pinterest lead magnet).
 
 ## Voice and facts
 - Hooks and blurbs in HER playful voice; salvage her existing wording verbatim
