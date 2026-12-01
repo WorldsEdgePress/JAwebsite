@@ -23,7 +23,7 @@ NEVER put this folder inside Dropbox (Dropbox corrupts git).
 ## Page inventory
 index.html (home) · bookshelf.html (every cover in a tablet frame on CSS shelf
 planks, newest first, NO ribbons/badges/text — hover shows the title) · book pages: the-space-between, forbidden-fruit,
-the-dukes-christmas-consort, wolfsbane, bite-me-its-halloween (standalone, paranormal shelf),
+the-dukes-christmas-consort, wolfsbane, waking-the-dragon-lord (Mate or Madness 2), bite-me-its-halloween (standalone, paranormal shelf),
 accidentally-inheriting-a-duke-at-christmas (standalone, regency shelf) · series: hot-lemonade · genres: fantasy, regency,
 paranormal-romance, futuristic (PURE shelves — both Christmas duke books live on regency only; his
 "Fantasy regency" badge is a flavor label) · freebies.html · redirect stubs:
@@ -65,6 +65,10 @@ fantasy-regency, sci-fi-fantasy, jessealexanderbooks/ (old QR codes — keep).
    URL into the top "Inspect any URL" bar, presses Enter, clicks REQUEST INDEXING.
    (Site registered with Google Search Console + Bing Webmaster Tools 10 Nov 2026;
    verification file googlee4a28444e7adb619.html in the root — NEVER delete it.)
+10. **One week after release – Goodreads**: remind her to check the book shows on Jesse's
+   Goodreads author profile (claimed), then put it on Jesse's Want to Read shelf and add it to
+   the fitting Listopia lists (that month's "MM New Releases" list + genre/holiday lists) via
+   the list's Add Books To This List ▸ My Books. One add from Jesse only; never ask others to vote.
 
 ## Preorder lifecycle (template: Wolfsbane, July 2026)
 1. **Announced, not yet buyable**: coming-soon card (release-date tag, "Preorder is
@@ -83,10 +87,12 @@ fantasy-regency, sci-fi-fantasy, jessealexanderbooks/ (old QR codes — keep).
    (keep the StoryOrigin universal link as href), delete the callout, update the
    page's meta/og descriptions from "Releases <date>" to "Out now", move the llms.txt
    entry from Preorder to Books. Ribbon text flips Preorder → **New**.
-4. **The New ribbon** (her convention, Aug 2026; current holder: Accidentally Inheriting a Duke at Christmas, Oct 2026): the newest released book wears the
+4. **The New ribbon** (her convention, Aug 2026): the newest released book wears the
    gold "New" ribbon on its covers sitewide. When the next book releases (or goes to
    preorder), it takes the ribbon and the previous holder's ribbon-wrap/ribbon markup
    is removed. Exactly one ribbon-wearer at a time.
+   EXCEPTION (her call, Dec 2026): Waking the Dragon Lord AND Accidentally Inheriting a Duke
+   at Christmas both wear New through December; take Accidentally's ribbon off in January 2027.
 5. **The "Working on / coming soon" section** (home, renamed Aug 2026): each
    soon-card carries a status `.next-tag` — "Coming in <month>" when a release window
    exists, "Working on" for WIPs; the nearest release gets the `featured` card style.
@@ -111,6 +117,9 @@ fantasy-regency, sci-fi-fantasy, jessealexanderbooks/ (old QR codes — keep).
 - Never list giveaways that are toggled OFF in StoryOrigin. (The old "Bite Me, It's
   Halloween" GIVEAWAY stays off — it grew into a full paid release, standalone, no
   series, coming September 2026. Don't confuse the two.)
+- Accidentally's freebies: "A Little Christmas Mischief" (opening scene + coloring page) is
+  PUBLIC and on the site (Dec 2026). "A Christmas Coloring Collection" is book-buyers-only
+  (back matter) — NOT on the site until she says so (planned: early 2027).
 
 ## Voice and facts
 - Hooks and blurbs in HER playful voice; salvage her existing wording verbatim

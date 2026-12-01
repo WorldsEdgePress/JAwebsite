@@ -832,3 +832,23 @@ main > section.shelf {
   .shelf { --shelf-w: 104px; --shelf-row: 218px; }
   .shelf-grid { column-gap: 14px; padding: 0 6px; max-width: calc(3 * var(--shelf-w) + 2 * 14px + 12px); }
 }
+
+/* Story strip — a book's A+ banners stacked in "More from this world" */
+.story-strip {
+  display: grid;
+  gap: 10px;
+  max-width: 760px;
+  margin: 0 auto 22px;
+}
+
+.story-strip img {
+  display: block;
+  width: 100%;
+  border-radius: 4px;
+  border: 3px solid var(--tan);
+  outline: 1px solid rgba(243, 205, 93, 0.55);
+  outline-offset: 4px;
+}
+
+/* a lone freebie card sits at card width, centered, instead of stretching across */
+.freebie-grid:has(> .freebie-card:only-child) { max-width: 300px; }
